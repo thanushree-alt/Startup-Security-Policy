@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Access Control Policy | THANUSHREE M K</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #e6f4f1 0%, #ece6f7 100%);
+      color: #3b4a58;
+      line-height: 1.7;
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+    .wrap { max-width: 800px; margin: 0 auto; }
+    .back { display: inline-block; margin-bottom: 24px; color: #4a6fa5; text-decoration: none; font-weight: 600; }
+    .back:hover { text-decoration: underline; }
+    h1 { font-size: 2.2em; color: #4a6fa5; margin-bottom: 8px; }
+    .tagline { color: #5d6d7e; margin-bottom: 30px; }
+    .panel { background: #ffffff; border-radius: 16px; padding: 28px; margin-bottom: 24px; box-shadow: 0 6px 18px rgba(0,0,0,0.05); border-left: 6px solid #b5d8f0; }
+    .panel h2 { font-size: 1.2em; color: #4a6fa5; margin-bottom: 12px; }
+    .panel p, .panel li { color: #5d6d7e; }
+    .panel ul { padding-left: 22px; }
+    .panel li { margin-bottom: 8px; }
+    .problem { border-left-color: #f5d5c8; }
+    .fix { border-left-color: #a8dcd1; }
+    .metric { border-left-color: #c9b8ea; }
+    footer { text-align: center; color: #7f8c8d; font-size: 0.9em; margin-top: 30px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="index.html">← Back to all policies</a>
+
+    <h1>🚪 Access Control Policy</h1>
+    <p class="tagline">Gives people only the access they need, and removes it the moment they leave.</p>
+
+    <div class="panel problem">
+      <h2>The problem it solves</h2>
+      <p>A contractor finished a three-month project, but their GitHub and AWS access was never removed. Months later, their old credentials were still active, and an unused admin key was found in a repository. Without a formal offboarding checklist, the company had no record of who still had access to what.</p>
+    </div>
+
+    <div class="panel">
+      <h2>What the policy requires</h2>
+      <ul>
+        <li>Least privilege: each role gets only the access its job needs.</li>
+        <li>Onboarding: HR creates the record, the manager requests access, and IT provisions it. MFA is enrolled on day one.</li>
+        <li>Offboarding: HR notifies IT on the last day. All accounts are disabled within four hours, and devices are collected and wiped.</li>
+        <li>Tokens and access keys tied to the employee are rotated or revoked during offboarding.</li>
+        <li>Quarterly access reviews for all privileged roles, with evidence kept.</li>
+      </ul>
+    </div>
+
+    <div class="panel fix">
+      <h2>Why these choices</h2>
+      <p>Least privilege limits the damage any single compromised account can do. Offboarding has a strict time limit because former employees are one of the most common sources of unnoticed access. Quarterly reviews catch privilege creep, where people keep old permissions after changing roles.</p>
+    </div>
+
+    <div class="panel metric">
+      <h2>How to measure it</h2>
+      <ul>
+        <li>Average time to disable accounts after separation, target under four hours.</li>
+        <li>Number of privileged accounts without a completed quarterly review, target zero.</li>
+        <li>Number of active accounts belonging to former employees, target zero.</li>
+      </ul>
+    </div>
+
+    <footer>Built by THANUSHREE M K | GRC and Cybersecurity Portfolio</footer>
+  </div>
+</body>
+</html>
