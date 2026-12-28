@@ -3,88 +3,51 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Startup Security Policy Set | THANUSHREE M K</title>
+  <meta name="description" content="A practical GRC portfolio case study covering security policies, risk assessment, framework mapping and control testing for a fictional SaaS startup.">
+  <title>Startup Security & GRC Case Study | Thanushree M K</title>
   <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background: linear-gradient(135deg, #e6f4f1 0%, #ece6f7 100%);
-      color: #3b4a58;
-      line-height: 1.6;
-      min-height: 100vh;
-    }
-    header { text-align: center; padding: 60px 20px 40px; }
-    .badge {
-      display: inline-block;
-      font-size: 48px;
-      background: #d4efe9;
-      border-radius: 50%;
-      width: 90px;
-      height: 90px;
-      line-height: 90px;
-      margin-bottom: 16px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
-    }
-    h1 { font-size: 2.4em; color: #4a6fa5; margin-bottom: 10px; }
-    header p { max-width: 640px; margin: 0 auto; color: #5d6d7e; }
-    .container { max-width: 960px; margin: 0 auto; padding: 20px; }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 20px;
-    }
-    .card {
-      background: #ffffff;
-      border-radius: 16px;
-      padding: 24px;
-      box-shadow: 0 6px 18px rgba(0,0,0,0.05);
-      border-top: 5px solid #a8dcd1;
-    }
-    .card:nth-child(2) { border-top-color: #c9b8ea; }
-    .card:nth-child(3) { border-top-color: #b5d8f0; }
-    .card:nth-child(4) { border-top-color: #f5d5c8; }
-    .card:nth-child(5) { border-top-color: #cfe8b8; }
-    .card h2 { font-size: 1.15em; color: #4a6fa5; margin-bottom: 8px; }
-    .card h2 a { color: inherit; text-decoration: none; }
-    .card h2 a:hover { text-decoration: underline; }
-    .card p { font-size: 0.95em; color: #5d6d7e; }
-    footer { text-align: center; padding: 40px 20px; color: #7f8c8d; font-size: 0.9em; }
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:Inter,'Segoe UI',sans-serif;background:linear-gradient(135deg,#eaf5f1,#f1eef8);color:#344654;line-height:1.65;min-height:100vh}
+    header{text-align:center;padding:64px 20px 42px}.badge{display:inline-grid;place-items:center;width:76px;height:76px;border-radius:24px;background:#d8eee7;font-size:38px;margin-bottom:18px}
+    h1{font-size:clamp(2rem,5vw,3rem);color:#426b83;line-height:1.15;margin-bottom:14px}
+    header p{max-width:720px;margin:auto;color:#627381}
+    .container{max-width:1000px;margin:auto;padding:18px 22px 48px}
+    .eyebrow{font-size:.76rem;text-transform:uppercase;letter-spacing:.13em;font-weight:700;color:#5b8290;margin-bottom:8px}
+    .section-head{margin:34px 0 16px}.section-head h2{color:#3e6277;font-size:1.45rem}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:16px}
+    .card{display:block;background:#fff;text-decoration:none;color:inherit;border:1px solid #e1e9e7;border-radius:16px;padding:22px;box-shadow:0 7px 22px #3446540b;transition:transform .18s,box-shadow .18s}
+    .card:hover{transform:translateY(-3px);box-shadow:0 12px 26px #34465415}
+    .card h3{font-size:1.06rem;color:#426b83;margin-bottom:8px}.card p{font-size:.92rem;color:#687985}
+    .number{display:inline-block;color:#71958c;font-weight:700;font-size:.78rem;margin-bottom:10px}
+    .about{background:#ffffffb8;border:1px solid #e1e9e7;border-radius:16px;padding:22px;margin-top:26px}
+    .about p{color:#647582}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.chips span{background:#eaf3f1;border-radius:999px;padding:5px 10px;font-size:.8rem;color:#4d7180}
+    .notice{margin-top:18px;padding:14px 16px;background:#fff8e9;border-left:4px solid #d3ad6b;border-radius:8px;color:#6d624e;font-size:.9rem}
+    footer{text-align:center;padding:26px 20px 38px;color:#7c8b91;font-size:.88rem}
   </style>
 </head>
 <body>
-  <header>
-    <div class="badge">🛡️</div>
-    <h1>Startup Security Policy Set</h1>
-    <p>Five practical policies for a 50-person SaaS startup on Google Workspace, Slack, GitHub, AWS, and employee laptops.</p>
-  </header>
-
-  <main class="container">
-    <div class="grid">
-      <div class="card">
-        <h2><a href="acceptable-use.html">🖥️ Acceptable Use</a></h2>
-        <p>Rules for company laptops, approved software, internet use, and reporting lost devices within one hour.</p>
-      </div>
-      <div class="card">
-        <h2><a href="password-mfa.html">🔑 Password and MFA</a></h2>
-        <p>Minimum 14-character passwords, mandatory MFA on Google Workspace, Slack, GitHub, and AWS, and a company password manager.</p>
-      </div>
-      <div class="card">
-        <h2><a href="access-control.html">🚪 Access Control</a></h2>
-        <p>Least-privilege onboarding, accounts disabled within four hours of offboarding, and quarterly access reviews.</p>
-      </div>
-      <div class="card">
-        <h2><a href="data-classification.html">🗂️ Data Classification</a></h2>
-        <p>Four levels, from Public to Restricted, with handling rules for customer data, secrets, and documents.</p>
-      </div>
-      <div class="card">
-        <h2><a href="incident-reporting.html">🚨 Incident Reporting</a></h2>
-        <p>Clear steps for reporting phishing and suspicious activity, with acknowledgment within one hour and no blame.</p>
-      </div>
-    </div>
-  </main>
-
-  <footer>
-    <p>Built by THANUSHREE M K | GRC and Cybersecurity Portfolio</p>
-  </footer>
-</body>
-</html>
+<header><div class="badge">🛡️</div><div class="eyebrow">Governance · Risk · Compliance</div>
+<h1>Startup Security & GRC Case Study</h1>
+<p>A hands-on portfolio simulation for a fictional 50-person SaaS startup. Explore its security policies, identify business risks, map controls to recognised frameworks and practise evidence-based control testing.</p></header>
+<main class="container">
+  <div class="section-head"><div class="eyebrow">01 · Policy design</div><h2>Security policy set</h2></div>
+  <div class="grid">
+    <a class="card" href="acceptable-use.html"><span class="number">POLICY 01</span><h3>🖥️ Acceptable Use</h3><p>Company device expectations, approved software, safe internet use and lost-device reporting.</p></a>
+    <a class="card" href="password-mfa.html"><span class="number">POLICY 02</span><h3>🔑 Password and MFA</h3><p>Authentication requirements, MFA expectations and password-manager use.</p></a>
+    <a class="card" href="access-control.html"><span class="number">POLICY 03</span><h3>🚪 Access Control</h3><p>Least privilege, joiner-mover-leaver processes, offboarding and access reviews.</p></a>
+    <a class="card" href="data-classification.html"><span class="number">POLICY 04</span><h3>🗂️ Data Classification</h3><p>Four information classifications and handling expectations for sensitive data.</p></a>
+    <a class="card" href="incident-reporting.html"><span class="number">POLICY 05</span><h3>🚨 Incident Reporting</h3><p>Reporting channels, employee responsibilities and incident communication.</p></a>
+  </div>
+  <div class="section-head"><div class="eyebrow">02 · Risk management</div><h2>Assess and treat business risks</h2></div>
+  <div class="grid">
+    <a class="card" href="risk-assessment-register.html"><span class="number">GRC ARTIFACT 01</span><h3>📋 Risk Assessment Register</h3><p>Ten sample SaaS business risks, a likelihood-impact scoring method, proposed treatments, owners and an example follow-up plan.</p></a>
+  </div>
+  <div class="section-head"><div class="eyebrow">03 · Control assurance</div><h2>Map frameworks and test controls</h2></div>
+  <div class="grid">
+    <a class="card" href="control-mapping-audit-test.html"><span class="number">GRC ARTIFACT 02</span><h3>🧭 Framework Mapping & Audit Test Plan</h3><p>Policy-to-ISO control traceability, a sample MFA evidence test, pass/fail criteria and a hypothetical audit finding.</p></a>
+  </div>
+  <section class="about"><div class="eyebrow">Project context</div><h2>How this case study is structured</h2><p>The scenario assumes a fictional SaaS startup using Google Workspace, Slack, GitHub, AWS and employee laptops. The work demonstrates a learning workflow: document requirements, identify risks, relate controls to framework references, define evidence and record test results.</p><div class="chips"><span>ISO/IEC 27001:2022</span><span>NIST CSF 2.0</span><span>Risk assessment</span><span>Control testing</span><span>Evidence documentation</span></div>
+  <div class="notice"><b>Portfolio transparency:</b> This is a self-directed, simulated case study. Risk scores, test results and findings are illustrative; no real organisation was assessed and no production controls were implemented or audited.</div></section>
+</main>
+<footer>Created by Thanushree M K · GRC and Cybersecurity Learning Portfolio</footer>
+</body></html>
