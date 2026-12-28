@@ -28,7 +28,21 @@
     .fix { border-left-color: #a8dcd1; }
     .metric { border-left-color: #c9b8ea; }
     footer { text-align: center; color: #7f8c8d; font-size: 0.9em; margin-top: 30px; }
-  </style>
+  <style>
+:root{color-scheme:dark;--bg:#080e18;--panel:#101b2b;--panel2:#0c1522;--line:#23364b;--ink:#dce8f4;--muted:#91a5ba;--cyan:#48d7e8;--green:#6ce0b5;--amber:#f2bd68}
+*{box-sizing:border-box}html{background:var(--bg)}body{background:radial-gradient(ellipse at 12% 0%,#10243a 0%,#080e18 48%,#070b12 100%)!important;color:var(--ink)!important;font-family:Inter,ui-monospace,"SFMono-Regular",Consolas,monospace!important;line-height:1.7}
+a{color:var(--cyan)!important}a:hover{color:var(--green)!important}header{background:linear-gradient(135deg,#101f31,#0b1522)!important;border:1px solid var(--line);border-radius:10px!important;position:relative;overflow:hidden}
+header:after{content:"SYSTEM / SECURITY LAB";display:block;color:var(--green);font:11px ui-monospace,monospace;letter-spacing:.18em;margin-top:18px}
+h1,h2,h3{color:#e5f2ff!important;letter-spacing:-.025em}p,li,td{color:var(--muted)!important}
+.panel,.card,.stat,section,.about{background:linear-gradient(145deg,#111e2e,#0c1623)!important;border:1px solid var(--line)!important;border-radius:10px!important;box-shadow:0 12px 30px #0005!important}
+.panel{border-left:3px solid var(--cyan)!important}.problem{border-left-color:var(--amber)!important}.fix{border-left-color:var(--green)!important}.metric{border-left-color:var(--cyan)!important}
+th{background:#17283a!important;color:var(--cyan)!important}td,th{border-bottom:1px solid var(--line)!important}
+.tag,.eyebrow,.number{color:var(--green)!important}.notice,.note{background:#201c16!important;color:#e7c98d!important;border-left-color:var(--amber)!important}
+.badge{background:#102c39!important;border:1px solid #245568;border-radius:12px!important}
+footer{color:#71879d!important;border-top:1px solid var(--line);margin-top:32px}
+code{background:#14263a!important;color:var(--green)!important}
+@media(max-width:650px){header{padding:24px!important}.panel,section,.card{padding:18px!important}}
+</style></style>
 </head>
 <body>
   <div class="wrap">
