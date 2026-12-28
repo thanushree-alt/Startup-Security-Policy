@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Classification Policy | THANUSHREE M K</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #e6f4f1 0%, #ece6f7 100%);
+      color: #3b4a58;
+      line-height: 1.7;
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+    .wrap { max-width: 800px; margin: 0 auto; }
+    .back { display: inline-block; margin-bottom: 24px; color: #4a6fa5; text-decoration: none; font-weight: 600; }
+    .back:hover { text-decoration: underline; }
+    h1 { font-size: 2.2em; color: #4a6fa5; margin-bottom: 8px; }
+    .tagline { color: #5d6d7e; margin-bottom: 30px; }
+    .panel { background: #ffffff; border-radius: 16px; padding: 28px; margin-bottom: 24px; box-shadow: 0 6px 18px rgba(0,0,0,0.05); border-left: 6px solid #f5d5c8; }
+    .panel h2 { font-size: 1.2em; color: #4a6fa5; margin-bottom: 12px; }
+    .panel p, .panel li { color: #5d6d7e; }
+    .panel ul { padding-left: 22px; }
+    .panel li { margin-bottom: 8px; }
+    .problem { border-left-color: #f5d5c8; }
+    .fix { border-left-color: #a8dcd1; }
+    .metric { border-left-color: #cfe8b8; }
+    table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+    th, td { text-align: left; padding: 10px; border-bottom: 1px solid #e3eaf0; color: #5d6d7e; vertical-align: top; }
+    th { color: #4a6fa5; }
+    footer { text-align: center; color: #7f8c8d; font-size: 0.9em; margin-top: 30px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="index.html">← Back to all policies</a>
+
+    <h1>🗂️ Data Classification Policy</h1>
+    <p class="tagline">Labels every piece of data by sensitivity, so people know how to handle it.</p>
+
+    <div class="panel problem">
+      <h2>The problem it solves</h2>
+      <p>A team member emailed a spreadsheet of customer phone numbers to a personal address so they could work from home. Nobody had labeled the file as confidential, so no one stopped it. With clear classes, the file would have been marked Restricted, and the policy would have banned sending it by email.</p>
+    </div>
+
+    <div class="panel">
+      <h2>The four classes</h2>
+      <table>
+        <tr><th>Class</th><th>Examples</th><th>Handling</th></tr>
+        <tr><td>Public</td><td>Marketing pages, press releases</td><td>No restriction</td></tr>
+        <tr><td>Internal</td><td>Team wikis, internal docs</td><td>Internal staff only</td></tr>
+        <tr><td>Confidential</td><td>Financial reports, product roadmap</td><td>Restricted access, encrypted at rest</td></tr>
+        <tr><td>Restricted</td><td>Customer personal data, credentials, secrets</td><td>Named access only, encrypted, logged, never sent by email</td></tr>
+      </table>
+    </div>
+
+    <div class="panel fix">
+      <h2>Why these choices</h2>
+      <p>Four levels are enough to be clear without overwhelming employees. Putting the handling rule next to each class means people know what to do without reading a long document. Secrets are never stored in GitHub, because a leaked key in a public repository can be exploited within minutes.</p>
+    </div>
+
+    <div class="panel metric">
+      <h2>How to measure it</h2>
+      <ul>
+        <li>Percentage of documents in shared drives that carry a classification label, target 95% or higher.</li>
+        <li>Number of secrets detected in GitHub repositories, target zero.</li>
+        <li>Number of Restricted files shared outside approved access lists, target zero.</li>
+      </ul>
+    </div>
+
+    <footer>Built by THANUSHREE M K | GRC and Cybersecurity Portfolio</footer>
+  </div>
+</body>
+</html>
